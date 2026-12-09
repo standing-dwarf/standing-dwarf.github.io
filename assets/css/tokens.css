@@ -1,0 +1,23 @@
+:root {
+  /* Brand */
+  --sd-accent: #E74C3C;
+  --sd-warning: #f5a623;
+  --sd-success: #4ebf71;
+
+  /* Dark palette */
+  --sd-dark-background: #181818;
+  --sd-dark-surface: #242424;
+  --sd-dark-foreground: #f5f5f5;
+  --sd-dark-foreground-strong: #ffffff;
+  --sd-dark-muted: #a3a3a3;
+  --sd-dark-border: rgba(255, 255, 255, 0.14);
+  --sd-dark-overlay: rgba(0, 0, 0, 0.72);
+
+  /* Light palette */
+  --sd-light-background: #ffffff;
+  --sd-light-foreground: #171717;
+  --sd-light-muted: #666666;
+  --sd-light-border: #171717;
+  --sd-light-border-subtle: #dddddd;
+  --sd-light-border-input: #888888;
+}
